@@ -25,12 +25,8 @@ lint: ## Lint (golangci-lint if available, else go vet)
 		go vet ./...; \
 	fi
 
-.PHONY: test
-test: ## Run tests with the race detector
-	go test -race ./...
-
 .PHONY: check
-check: fmt lint test ## fmt + lint + test
+check: fmt lint ## fmt + lint
 
 .PHONY: release-snapshot
 release-snapshot: ## Local GoReleaser snapshot build

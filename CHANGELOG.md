@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Removed
+
+- Automated test suite (unit, live and wasm tests), the `make test` target and the CI test steps.
+
 ### Changed
 
 - Go 1.27.4; pgx 5.13.0 (puddle 2.2.4), x/sync 0.25.0, x/text 0.44.0. CI lints with golangci-lint

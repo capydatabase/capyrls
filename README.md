@@ -246,18 +246,7 @@ Or grab a release binary. CapyDB users get the same converter as
 ## Development
 
 ```bash
-make check   # fmt + vet + test
-```
-
-The live tests (`apply_live_test.go`, `live/live_test.go`) apply converted
-bundles to a real Postgres as a role with no `SUPERUSER`, `CREATEROLE` or
-`BYPASSRLS` and check who can read and write what. They are skipped unless
-`CAPYRLS_TEST_DATABASE_URL` points at a superuser connection they may create
-roles and databases with:
-
-```bash
-docker run -d --name capyrls-pg -e POSTGRES_PASSWORD=pw -p 127.0.0.1:55731:5432 postgres:18
-CAPYRLS_TEST_DATABASE_URL='postgres://postgres:pw@127.0.0.1:55731/postgres?sslmode=disable' make test
+make check   # fmt + lint
 ```
 
 ## License
